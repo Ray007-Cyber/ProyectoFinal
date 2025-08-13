@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.proyectofinalfx.EditarUsuarioController">
+    <TextField fx:id="nombreUsuarioField" promptText="Nombre de usuario" editable="false"/>
+    <TextField fx:id="nombreField" promptText="Nombre"/>
+    <TextField fx:id="apellidoField" promptText="Apellido"/>
+    <TextField fx:id="telefonoField" promptText="Número de teléfono"/>
+    <TextField fx:id="emailField" promptText="Correo electrónico"/>
+    <PasswordField fx:id="contrasenaField" promptText="Nueva contraseña (dejar en blanco si no cambia)"/>
+    <HBox spacing="10.0" alignment="CENTER">
+        <Button text="Guardar" onAction="#onGuardarClick"/>
+        <Button text="Cancelar" onAction="#onCancelarClick"/>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.proyectofinalfx.EditarProductoController">
+    <TextField fx:id="nombreField" promptText="Nombre"/>
+    <TextField fx:id="marcaField" promptText="Marca"/>
+    <TextField fx:id="categoriaField" promptText="Categoría"/>
+    <TextField fx:id="precioField" promptText="Precio"/>
+    <TextField fx:id="cantidadField" promptText="Cantidad disponible"/>
+    <HBox spacing="10.0" alignment="CENTER">
+        <Button text="Guardar" onAction="#onGuardarClick"/>
+        <Button text="Cancelar" onAction="#onCancelarClick"/>
+    </HBox>
+</VBox>

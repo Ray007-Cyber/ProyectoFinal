@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.proyectofinalfx.GestionUsuariosController">
+    <TableView fx:id="usuariosTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="nombreUsuarioColumn" text="Nombre de Usuario"/>
+            <TableColumn fx:id="nombreColumn" text="Nombre"/>
+            <TableColumn fx:id="apellidoColumn" text="Apellido"/>
+            <TableColumn fx:id="telefonoColumn" text="Teléfono"/>
+            <TableColumn fx:id="emailColumn" text="Email"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10.0" alignment="CENTER">
+        <Button text="Editar Usuario" onAction="#onEditarUsuarioClick"/>
+        <Button text="Eliminar Usuario" onAction="#onEliminarUsuarioClick"/>
+        <Button text="Volver" onAction="#onVolverClick"/>
+    </HBox>
+</VBox>

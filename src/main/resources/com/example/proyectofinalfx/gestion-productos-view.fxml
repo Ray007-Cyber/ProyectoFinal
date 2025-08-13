@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.proyectofinalfx.GestionProductosController">
+    <TableView fx:id="productosTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="nombreColumn" text="Nombre"/>
+            <TableColumn fx:id="marcaColumn" text="Marca"/>
+            <TableColumn fx:id="categoriaColumn" text="Categoría"/>
+            <TableColumn fx:id="precioColumn" text="Precio"/>
+            <TableColumn fx:id="cantidadColumn" text="Cantidad"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10.0" alignment="CENTER">
+        <Button text="Nuevo Producto" onAction="#onNuevoProductoClick"/>
+        <Button text="Editar Producto" onAction="#onEditarProductoClick"/>
+        <Button text="Eliminar Producto" onAction="#onEliminarProductoClick"/>
+        <Button text="Volver" onAction="#onVolverClick"/>
+    </HBox>
